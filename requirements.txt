@@ -1,3 +1,7 @@
+# Whisper only runs on CPU here. On Linux, PyPI's torch brings CUDA (over 2 GiB
+# once bundled, more than a GitHub release asset can hold); this index has the
+# CPU build, which pip prefers. The desktop release installs from this file.
+--extra-index-url https://download.pytorch.org/whl/cpu
 PySide6
 openai-whisper
 torch
