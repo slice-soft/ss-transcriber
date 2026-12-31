@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1-rc.2](https://github.com/slice-soft/ss-transcriber/compare/v0.1.1-rc.1...v0.1.1-rc.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* bundle the CPU build of torch on Linux ([#10](https://github.com/slice-soft/ss-transcriber/issues/10)) ([#13](https://github.com/slice-soft/ss-transcriber/issues/13)) ([e963861](https://github.com/slice-soft/ss-transcriber/commit/e963861d06306d1e945bac331daf6974b8f7f791))
+
 ## [0.1.1-rc.1](https://github.com/slice-soft/ss-transcriber/compare/v0.1.1-rc...v0.1.1-rc.1) (2026-11-25)
 
 
